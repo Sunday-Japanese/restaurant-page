@@ -1,10 +1,10 @@
 import srcImage from "../restaurant.jpg";
+let divContent = document.querySelector("#content");
 
 function homeUI() {
     let createImage = document.createElement("img");
     createImage.src = srcImage
 
-    let divContent = document.querySelector("#content");
     let headLine = document.createElement("h1");
     let para = document.createElement("p");
 
@@ -14,6 +14,6 @@ function homeUI() {
     divContent.append(headLine,para,createImage)
 };
 
-export {homeUI};
+export {homeUI,divContent};
 
 
