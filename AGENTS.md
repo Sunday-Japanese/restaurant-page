@@ -30,3 +30,6 @@ Static restaurant page built with Webpack. ES modules (`"type": "module"` in pac
 
 - No tests, lint, or typecheck configured.
 - `webpack.config.js` uses `import.meta.dirname` (requires Node 21+).
+- `src/menue.js` is misspelled (should be "menu") — it's the real filename, don't "fix" it.
+- `dist/` is gitignored and only exists after `npm run build`. The `clean: true` option wipes it each build.
+- `home-page.js` exports `divContent` (a module-level `#content` querySelector). `index.js` imports it to clear content on tab switch. New tab modules should follow the same pattern as `menue.js`/`contact.js` and query `#content` internally.
