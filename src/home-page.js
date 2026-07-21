@@ -1,4 +1,4 @@
-import srcImage from "../restaurant.jpg";
+import srcImage from "./restaurant.jpg";
 let divContent = document.querySelector("#content");
 
 function homeUI() {
